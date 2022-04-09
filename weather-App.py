@@ -2,6 +2,8 @@
 
 import requests
 
+import utils.transport
+import utils.session
 API_ROOT = 'https://www.metaweather.com'
 API_LOCATION = '/api/location/search/?query='
 API_WEATHER = '/api/location/'  # + woeid
